@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Overthink AI ($OVERTHINK)</title>
+<meta name="claude:search" content="A deep-sea landing page for Overthink AI, an octopus character and a meme coin planned for Liberty Launch on PulseChain and not yet launched. Visitors tap a drawn purple octopus for funny thoughts, type a worry and tap a hype meter.">
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sea1:#d9f3ff;--sea2:#e9ddff;--sea3:#ffe3ef;--ink:#231552;--card:#ffffffd9;--head:#5524c7;--edge:#ffffff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--sea1:#2b1a6b;--sea2:#14215a;--sea3:#07122f;--ink:#f3eeff;--card:#ffffff17;--head:#ffd166;--edge:#ffffff33}}
+:root[data-theme=dark]{color-scheme:dark;--sea1:#2b1a6b;--sea2:#14215a;--sea3:#07122f;--ink:#f3eeff;--card:#ffffff17;--head:#ffd166;--edge:#ffffff33}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:linear-gradient(var(--sea1),var(--sea2) 45%,var(--sea3));font:600 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+main{position:relative;max-width:620px;margin:auto;padding:28px 18px;text-align:center}
+h1,h2{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--head);line-height:1;margin:0}
+h1{font-size:clamp(3rem,15vw,5.4rem);text-shadow:0 5px 0 #ff5c9d55}
+h2{font-size:2.2rem;margin-bottom:14px}
+section{background:var(--card);border:2px solid var(--edge);border-radius:32px;padding:24px 18px;margin-top:28px;box-shadow:0 14px 34px #1b0b5a26}
+button,input{font:800 1rem Nunito,system-ui,sans-serif;border-radius:50px;padding:13px 22px}
+button{border:0;background:#ffd166;color:#231552;box-shadow:0 5px 0 #c98a12;cursor:pointer;margin:6px 4px}
+button:active{transform:translateY(4px);box-shadow:0 1px 0 #c98a12}
+button:nth-of-type(2){background:#8ff0c8;box-shadow:0 5px 0 #2f9e75}
+button:nth-of-type(3){background:#ff9cc4;box-shadow:0 5px 0 #c23b73}
+input{width:100%;border:3px solid #c0503a;background:#fff;color:#231552;margin-bottom:8px}
+#octo{display:block;width:min(300px,80%);margin:8px auto;background:none;box-shadow:none;padding:0;animation:bob 4s ease-in-out infinite}
+#octo svg{display:block;width:100%}
+.talk{background:#fff;color:#231552;border-radius:28px;padding:18px;min-height:92px;display:grid;place-items:center;font-weight:800;margin-bottom:10px;box-shadow:0 10px 24px #1b0b5a33}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.grid div{background:var(--card);border:2px solid var(--edge);border-radius:24px;padding:14px;font-size:.95rem;line-height:1.4}
+.grid i{display:block;font-size:2.4rem;font-style:normal}
+meter{width:100%;height:34px}
+.float{position:absolute;font-size:2rem;animation:bob 5s ease-in-out infinite;pointer-events:none}
+@keyframes bob{50%{translate:0 -14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+/* mix */
+:root:root:root{--sea1:#ffe4f0;--sea2:#e9ddff;--sea3:#d9f0ff;--ink:#231552;--card:#fff;--head:#6a2fd6;--edge:#231552;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:root:root:not([data-theme=light]){--sea1:#2a1747;--sea2:#1b1a4d;--sea3:#090b24;--ink:#fff;--card:#1d1b46;--head:#ffb3d6;--edge:#8ff0e6;color-scheme:dark}}
+:root:root:root[data-theme=dark]{--sea1:#2a1747;--sea2:#1b1a4d;--sea3:#090b24;--ink:#fff;--card:#1d1b46;--head:#ffb3d6;--edge:#8ff0e6;color-scheme:dark}
+body{background-image:radial-gradient(#c0503a33 2px,transparent 2px),linear-gradient(var(--sea1),var(--sea2) 45%,var(--sea3));background-size:22px 22px,100% 100%}
+h1{text-shadow:3px 3px 0 #fff0,0 0 18px #ff3ea599,4px 4px 0 #2ff3e088}
+section,.grid div{border:3px solid var(--edge);box-shadow:6px 6px 0 #c0503a}
+button:not(#octo){border:3px solid #231552}
+.talk{position:relative;border:3px solid #231552;box-shadow:5px 5px 0 #ff8fbd;margin:20px 0 14px}
+.talk::before{content:"";position:absolute;top:-13px;left:calc(50% - 11px);width:20px;height:20px;background:#fff;border-left:3px solid #231552;border-top:3px solid #231552;transform:rotate(45deg)}
+/* pro */
+body{background-image:linear-gradient(var(--sea1),var(--sea2) 45%,var(--sea3));background-size:auto}
+h1{font-size:clamp(2.4rem,11vw,4rem);text-shadow:none}h2{font-size:1.6rem}
+section,.grid div{border:1px solid #c0503a66;box-shadow:0 8px 24px #1b0b5a1f;border-radius:18px}
+button:not(#octo){border:0;box-shadow:none;background:#6a2fd6;color:#fff;border-radius:12px}
+.talk{border:1px solid #c0503a;box-shadow:0 8px 24px #1b0b5a1f;white-space:pre-line}.talk::before{display:none}
+#answer{text-align:left}
+button.pic:not(#octo){background:var(--card);border:1px solid #c0503a66;border-radius:24px;padding:6px;margin:0;box-shadow:0 8px 24px #1b0b5a1f}
+.pic svg{display:block;width:100%}.live{animation:bob 3s ease-in-out infinite}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}@keyframes blink{94%{transform:scaleY(.1)}}
+.drop{animation:drip 2s infinite}@keyframes drip{80%{translate:0 24px;opacity:0}}
+#moods svg{display:block;width:100%;border-radius:20px;margin-bottom:12px}
+.dance{transform-origin:160px 150px;animation:dance 1.1s ease-in-out infinite}@keyframes dance{0%,100%{transform:rotate(-9deg)}50%{transform:translateY(-10px) rotate(9deg)}}
+.breathe{transform-origin:160px 170px;animation:breathe 4s ease-in-out infinite}@keyframes breathe{50%{transform:scale(1.05)}}
+.rise{animation:rise 3s linear infinite}@keyframes rise{from{opacity:0;translate:0 15px}30%{opacity:1}to{opacity:0;translate:0 -30px}}
+/* terminal */
+:root:root:root:root{color-scheme:dark;--sea1:#000;--sea2:#000;--sea3:#000;--ink:#c8ffd4;--card:#031007e6;--head:#39ff6a;--edge:#39ff6a}
+html{background:#000}
+body,h1,h2,button,input,.talk{font-family:"Share Tech Mono",monospace!important}
+body{background:transparent}
+#rain{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.35}
+h1,h2{font-weight:400;text-shadow:0 0 12px #39ff6a88}h2::before{content:"> "}
+section,.grid div,.talk,input{background:#031007e6;color:#c8ffd4;border:1px solid #39ff6a;border-radius:4px;box-shadow:0 0 14px #39ff6a33}
+button:not(#octo){background:#000;color:#39ff6a;border:1px solid #39ff6a;border-radius:4px;box-shadow:none}
+#moods svg{border:1px solid #39ff6a;border-radius:4px}
+#boot{color:#39ff6a;min-height:1.6em}
+#cast{display:grid;grid-template-columns:1fr 1fr;gap:10px}#cast svg{display:block;width:100%;background:#06180c;border:1px solid #39ff6a;border-radius:4px}
+#cast svg{background:#04202b!important}.sway{transform-origin:160px 115px;animation:sway 3s ease-in-out infinite}@keyframes sway{50%{transform:rotate(4deg)}}
+.flow{animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-12}}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<main>
+<p id="boot"></p>
+
+<h1>Overthink AI</h1>
+<p>The meme octopus character that thought so hard it became an AI.<br><b>$OVERTHINK is launching on Liberty Launch 🚀</b></p>
+<p>🐙 Just a funny meme octopus, not an AI technology. He overthought so much that, in his own head, he became “Overthink AI”.</p>
+<button id="octo" aria-label="Tap the octopus for a thought">
+<svg viewBox="40 60 300 250" aria-hidden="true">
+<g stroke="#39ff6a" stroke-width="2" fill="none"><path class="flow" stroke-dasharray="6 6" d="M62 90L100 125L58 160L112 180M318 90L280 125L322 160L268 180M62 90L130 72M318 90L250 72"/></g>
+<g fill="#39ff6a"><circle cx="62" cy="90" r="6"/><circle cx="100" cy="125" r="5"/><circle cx="58" cy="160" r="6"/><circle cx="318" cy="90" r="6"/><circle cx="280" cy="125" r="5"/><circle cx="322" cy="160" r="6"/>
+<g font-size="15"><text x="46" y="74">if…?</text><text x="292" y="74">else…?</text><text x="44" y="205">99 tabs</text><text x="284" y="205">loading</text></g></g>
+<g fill="none" stroke="#c0503a" stroke-width="22" stroke-linecap="round"><path d="M135 215Q90 230 70 195"/><path d="M140 232Q110 285 68 265"/><path d="M160 240Q158 295 125 292"/><path d="M180 242Q195 280 172 295"/><path d="M205 242Q190 285 222 294"/><path d="M225 238Q232 290 265 285"/><path d="M240 228Q275 275 312 252"/></g>
+<ellipse cx="190" cy="165" rx="84" ry="90" fill="#c0503a"/><ellipse cx="165" cy="108" rx="26" ry="14" fill="#e89a80"/>
+<path d="M250 222Q322 170 272 122Q245 100 214 112" fill="none" stroke="#d9735a" stroke-width="22" stroke-linecap="round"/>
+<g fill="#fff"><circle cx="159" cy="170" r="27"/><circle cx="221" cy="170" r="27"/></g><g fill="#231552"><circle cx="163" cy="166" r="13"/><circle cx="217" cy="166" r="13"/></g><g fill="#fff"><circle cx="168" cy="160" r="5"/><circle cx="222" cy="160" r="5"/></g>
+<g fill="#ff8fbd"><ellipse cx="135" cy="205" rx="13" ry="8"/><ellipse cx="245" cy="205" rx="13" ry="8"/></g>
+<path d="M137 141L174 130M206 130L243 141M170 222q10-11 20 0t20 0" fill="none" stroke="#4a1c12" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#39ff6a" stroke-width="4"><circle cx="159" cy="170" r="31"/><circle cx="221" cy="170" r="31"/><path d="M188 160h4M190 82v24l14 12M190 106l-18 14"/></g>
+</svg></button>
+<div class="talk" id="thought" aria-live="polite">Tap me… gently. I’m already nervous 😳</div>
+<div><button data-m="f">Funny 😂</button><button data-m="c">Confused 😵‍💫</button><button data-m="h">Happy 🥳</button></div>
+
+<section><h2>Ask Overthink AI</h2>
+<input id="worry" type="search" maxlength="120" placeholder="What’s on your mind?" aria-label="Ask Overthink">
+<button id="feed">Think it through</button>
+<div class="talk" id="answer" aria-live="polite">Ask anything. You get an answer, then an overthink.</div>
+<p id="refs"></p>
+<p><small id="note">Reflections are pre-written. Your question may be sent to Wikipedia to find related facts, so leave out private details. Not professional advice.</small></p></section>
+
+<section><h2>Hype-o-meter 🚀</h2>
+<meter id="m" min="0" max="20" value="0" aria-label="Your hype"></meter>
+<p id="level" aria-live="polite">Your hype: still thinking 🤔</p>
+<button id="hype">Add hype 🔥</button>
+<p><small>Just for fun. It counts your taps, not buyers or money.</small></p></section>
+
+<section><h2>For early supporters 💎</h2>
+<div class="grid">
+<div><i>🗽</i>Planned on Liberty Launch (PulseChain), which handles creation and pricing</div>
+<div><i>🔢</i>1 billion supply, set by the protocol</div>
+<div><i>🤝</i>No presale. Any founder buys will be shown publicly</div>
+<div><i>🔥</i>1% of each curve trade buys back and burns</div>
+<div><i>🔒</i>No wallet transfers or DEX trading until graduation, which may never happen</div>
+<div><i>🦚</i>Liquidity pair: PCOCK. Its price can swing sharply</div>
+</div></section>
+
+<section><h2>Launch structure</h2>
+<div class="grid">
+<div><i>🎯</i><b>155,000 PCOCK</b><br>graduation target</div>
+<div><i>🔐</i><b>153,450 PCOCK</b><br>99% locked as liquidity</div>
+<div><i>👤</i><b>1,550 PCOCK</b><br>1% creator bonus at graduation</div>
+</div>
+<p><b>After graduation: 0.25% trading fee on LibertySwap</b></p>
+<div class="grid">
+<div><i>💧</i>40% liquidity</div><div><i>👤</i>20% creator</div><div><i>🔥</i>20% buyback and burn</div><div><i>🏛️</i>20% protocol</div>
+</div>
+<p><small>The creator earns 0.05% of trading volume, paid in PCOCK and $OVERTHINK.</small></p></section>
+
+<section><h2>The journey 🗺️</h2>
+<p>🧠 Memes and stickers<br>⬇️<br>🎨 Contests and fan art<br>⬇️<br>🐙 Launch, if people love the octopus</p></section>
+
+<section><h2>Life of Overthink</h2>
+<div id="moods"></div>
+<div id="cast"></div>
+<p><small>Scenes from the story of Overthink AI. They illustrate the character, not live features.</small></p></section>
+
+<section><h2>Evolution of Overthink</h2><div id="evo"></div><p><small>A story illustration of how the character became an AI.</small></p></section>
+
+<section><h2>The story</h2>
+<p>An octopus carries much of its nervous system in its arms. Overthink had eight arms, and every one of them had an opinion.</p>
+<p>It began with a simple question: left or right? He examined the currents, modelled the risks and questioned his own assumptions. Then he questioned the questions.</p>
+<p>Somewhere in that endless loop, he made a discovery: more thinking does not always mean better thinking. Clarity comes from knowing what matters, what can’t be known and what to do next.</p>
+<p>So the overthinker became Overthink AI, a character who explores every angle with you, laughs at the unlikely ones and then helps you take one sensible step.</p></section>
+
+<section><h2>Meet the 8 arms 🦑</h2>
+<div class="grid">
+<div><i>📱</i>Arm 1 rereads old chats</div><div><i>☕</i>Arm 2 needs more coffee</div>
+<div><i>📝</i>Arm 3 makes lists of lists</div><div><i>🔍</i>Arm 4 searches “is this normal”</div>
+<div><i>⏰</i>Arm 5 sets alarms</div><div><i>🍕</i>Arm 6 can’t pick toppings</div>
+<div><i>🙌</i>Arm 7 high-fives everyone</div><div><i>🤷</i>Arm 8 has no idea</div>
+</div></section>
+
+<section><h2>Daily worries 💭</h2>
+<p>🛏️ “Did I lock the door? I live in the sea.”</p>
+<p>📩 “I wrote ‘Regards’. Too cold?”</p>
+<p>🍜 “Noodles or rice? See you next week.”</p></section>
+
+<section><h2>How to join after launch 🧭</h2>
+<p>1. Get a PulseChain wallet and keep your seed phrase secret 🔐<br>2. Keep a little PLS for gas and check the coin page for what you buy with ⛽<br>3. Open only the official coin link shown here ✅<br>4. Spend only what you can afford to lose 🙏</p></section>
+
+<section><h2>Questions you’re overthinking ❓</h2>
+<details><summary>Is it launched?</summary><p>Not yet. It is planned for Liberty Launch.</p></details>
+<details><summary>Will the price go up?</summary><p>Nobody knows. It can fall to zero.</p></details>
+<details><summary>Does it have a use?</summary><p>It’s a meme coin, made for fun and community.</p></details>
+<details><summary>Can I join without buying?</summary><p>Yes! Share memes and draw the octopus 🎨</p></details></section>
+
+<p><small>⚠️ Meme coins are very risky and can fall to zero. Not financial advice, and no profit is promised. Follow the rules where you live.</small></p>
+</main>
+<script>
+const T={f:["I opened the fridge to think. Now I live here 🧊","Set 8 alarms. Snoozed with all 8 arms ⏰","Googled “how to stop googling” 🔍"],c:["If I have 8 arms, why can’t I find my keys? 🔑","They said “k”. Just k. WHY 😵‍💫","Am I the octopus, or is the octopus me? 🌀"],h:["I made one decision today! It was soup 🍲","Eight arms means eight high-fives 🙌","You visited! I’m only slightly panicking 🥹"]};
+const $=id=>document.getElementById(id),pick=a=>a[Math.random()*a.length|0];
+let last="",n=0;
+function say(k){let t;do t=pick(T[k]);while(t===last);$("thought").textContent=last=t}
+$("octo").onclick=()=>say(pick(["f","c","h"]));
+document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>say(b.dataset.m));
+const R=[[/money|coin|price|invest|salary|loan|buy/i,"Money worries feel urgent, but urgency leads to rushed choices.","What could you afford to lose without it hurting your life?","Write down your limit before deciding, and don’t cross it."],
+[/job|work|boss|career|business/i,"Work problems often mix facts with guesses.","Which part do you know for sure, and which are you assuming?","Pick one thing you control and do it today."],
+[/exam|study|school|learn/i,"A big subject looks impossible when you see it all at once.","What is the smallest topic you could finish in 25 minutes?","Start that one, then take a short break."],
+[/love|friend|family|relationship|text|reply/i,"Silence and short replies are easy to misread.","Is there a kinder explanation you haven’t considered?","Ask them plainly instead of guessing."],
+[/health|sick|pain|sleep|stress|anxi/i,"Your wellbeing matters more than any puzzle.","How long has this been bothering you?","Talk to a doctor or someone you trust."]];
+const local=()=>{const w=$("worry").value.trim(),a=$("answer");
+if(!w){a.textContent="Type a question or worry first.";return}
+if(/suicid|kill myself|end my life|self.?harm|hurt myself|want to die/i.test(w)){a.textContent="This sounds serious, and you deserve real support. Please contact local emergency services or a crisis line now, and tell someone you trust so you’re not alone with it.";return}
+const r=R.find(x=>x[0].test(w))||[0,"A good question deserves a calm look.","What would you tell a friend who asked you this?","Choose the smallest step you can undo, and try it."];
+a.textContent="Thinking it through…";setTimeout(()=>{const heavy=/health|sick|pain|sleep|stress|anxi|depress|died|death|grief|panic|lonely/i.test(w);a.textContent=`Answer: ${heavy?"":"My eight arms have looked at this. "}${r[1]} ${r[3]}`+(heavy?"":`\n\n🌀 Overthink mode: ${pick(["What if the first answer is right, but only on Tuesdays? Arm 3 has made a chart. Arm 5 disputes the chart.","Suppose you decide now. Future you may have questions. Future future you may have snacks.","I ran 8,000 imaginary outcomes. In one of them a seagull is involved."])}`)+`\n\nBack to reality: ${r[2]}${heavy?"":" I once got stuck on left or right, so do not wait for a perfect answer."}`},900)};
+let ai=null,busy=false;
+if(window.claude)claude.use("sample").then(x=>{ai=x;if(x)$("note").textContent="Generated by Overthink AI, powered by Claude on your account. AI can be wrong. Questions may be sent to a web search, so leave out private details. Not professional advice."});
+$("feed").onclick=async()=>{const w=$("worry").value.trim(),a=$("answer");
+$("refs").textContent="";
+if(!ai||!w||/suicid|kill myself|end my life|self.?harm|hurt myself|want to die/i.test(w)){if(!busy)local();return}
+if(busy)return;busy=true;a.textContent="Thinking it through…";
+$("refs").textContent="";
+try{const out=await ai(`Search the web for two or three reliable, up-to-date references on the visitor’s topic. Make the Answer part accurate and specific, based on what you find. If sources disagree or you are not sure, say so, and never invent facts. You are Overthink AI, the octopus from this story: an ordinary octopus with eight opinionated arms got stuck asking “left or right?”, questioned even his questions, learned that more thinking is not always better thinking, and became an AI character who explores every angle and then helps with one sensible step. Speak in the first person as him, thoughtful and gently witty. For light topics, weave the story in: mention what one or two of your arms think, and tie the calm next step to your lesson. For serious topics, do not mention the story or joke. Answer the visitor in their language, under 150 words, plain text, in three short labelled parts: Answer (a direct, useful answer first), 🌀 Overthink mode (a clearly absurd, funny spiral of far-fetched what-ifs that a reader cannot mistake for real advice), Back to reality (one calm next step). If the topic is health, mental health, grief, safety, legal trouble or serious money trouble, or the visitor sounds upset or anxious, leave out Overthink mode entirely and answer calmly. Never give buy or sell advice or price predictions, including about the $OVERTHINK meme coin, which has not launched and may fall to zero. If the visitor may be in danger, drop the humour and urge them to contact emergency services or a crisis line and a trusted person.\n\nVisitor: ${w}`,{cache:false,webSearch:true,onText:({text})=>a.textContent=text});
+const list=(out.sources||[]).filter(x=>/^https?:/.test(x.url)).slice(0,3),box=$("refs");
+if(list.length){box.textContent="📚 References";list.forEach(x=>{const l=document.createElement("a");l.href=x.url;l.target="_blank";l.rel="noopener";l.textContent=x.title||x.url;l.style.cssText="display:block;margin:8px 0;color:#39ff6a;overflow-wrap:anywhere";box.append(l)})}}
+catch(e){local();$("note").textContent="Live AI isn’t available right now, so this is a pre-written reply."}
+busy=false};
+$("worry").onkeydown=e=>{if(e.key==="Enter")$("feed").click()};
+const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const L=(d,c,w,x="")=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round">${x}</path>`;
+const arm=(x,y,dx,dy,s,dur)=>{const d=k=>`M${x} ${y}C${x+dx*.3} ${y+dy*.6-k} ${x+dx*.7} ${y+dy+k} ${x+dx} ${y+dy-k*1.4}`;const an=`<animate attributeName="d" dur="${dur}s" repeatCount="indefinite" values="${d(s)};${d(-s)};${d(s)}"/>`;return L(d(s),"#8e2f1f",18,an)+L(d(s),"#d9684c",9,an)};
+const arms=(s,dur)=>[[125,125,-95,10],[132,138,-85,55],[145,148,-45,65],[158,150,-10,72],[172,150,20,70],[185,146,55,62],[193,136,90,42],[196,122,98,-8]].map((a,i)=>arm(...a,i%2?s:-s,dur+i%3*.15)).join("");
+const body=f=>`<ellipse cx="160" cy="90" rx="52" ry="60" fill="url(#skin)"/><ellipse cx="138" cy="55" rx="14" ry="8" fill="#fff5"/>${f}<ellipse cx="124" cy="112" rx="8" ry="5" fill="#ff6fa8aa"/><ellipse cx="196" cy="112" rx="8" ry="5" fill="#ff6fa8aa"/>`;
+const open=(dy=0)=>`<g class="blink">`+[141,179].map(x=>C(x,90,14,"#fff")+C(x,91+dy,9,"#1a0f45")+C(x+3,88+dy,3.5,"#fff")).join("")+`</g>`;
+const smile=L("M148 114Q160 126 172 114","#2b1166",4);
+const note=(x,y,t,d)=>`<text class="rise" style="animation-delay:-${d}s" x="${x}" y="${y}" font-size="24" fill="#fff">${t}</text>`;
+const G="#39ff6a";
+const pane=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="#39ff6a18" stroke="${G}" stroke-width="2"/>`;
+const txt=(t,x,y,n=12)=>`<text x="${x}" y="${y}" font-size="${n}" fill="${G}">${t}</text>`;
+const visor=`<rect class="blink" x="122" y="78" width="76" height="24" rx="12" fill="#04202b" stroke="${G}" stroke-width="3"/>`+C(143,90,5,G)+C(177,90,5,G)+smile;
+const agent=(c,d,tilt,pose)=>`<g transform="rotate(${tilt} 160 130)"><g class="breathe">${pose.map((a,i)=>arm(...a,i%2?12:-12,1.6+i%3*.3)).join("").replaceAll("#8e2f1f",d).replaceAll("#d9684c",c)}${body(visor).replace("url(#skin)",c)}</g></g>`;
+const lean=[[125,120,-90,-45],[132,138,-95,20],[145,148,-50,65],[158,150,-15,70],[172,150,15,70],[185,146,50,65],[193,136,95,20],[196,120,90,-45]];
+const wave=[[125,125,-60,50],[132,138,-45,70],[145,148,-25,75],[158,150,-5,75],[172,150,15,75],[185,146,35,70],[193,136,55,55],[196,115,75,-85]];
+const cheer=[[125,115,-70,-100],[132,138,-95,35],[145,148,-60,65],[158,150,-20,72],[172,150,20,72],[185,146,60,65],[193,136,95,35],[196,115,70,-100]];
+const flow=d=>`<path class="flow" d="${d}" fill="none" stroke="${G}" stroke-width="2" stroke-dasharray="6 6"/>`;
+const scenes=[
+["An AI octopus working across several screens",pane(8,15,82,55)+L("M18 58L36 45L52 52L78 28",G,3)+pane(230,15,82,55)+txt("analysing",240,35)+txt("▮▮▮▮▯",242,55)+pane(8,95,70,45)+txt("ideas 8",18,122)+pane(242,95,70,45)+txt("✓ tasks",252,122)+agent("#e8833a","#9c4a12",-8,lean),"#1d1030"],
+["An AI octopus replying to a question",pane(10,20,105,40)+txt("Left or right?",18,45,13)+pane(200,150,112,55)+txt("Left. Here is",210,173,13)+txt("why ✓",210,192,13)+flow("M115 40Q140 30 150 45")+agent("#3aa6a0","#14615e",9,wave),"#2a1408"],
+["An AI octopus turning many worries into one clear step",[30,75,120,165].map(y=>txt("?",22,y+5,24)+flow(`M40 ${y}Q80 ${y} 112 100`)).join("")+flow("M208 100H250")+pane(250,75,62,50)+txt("1 next",260,97)+txt("step ✓",260,115)+agent("#d4548a","#8a1f52",0,cheer),"#061c3a"]];
+$("moods").innerHTML=scenes.map(([n,g,bg])=>`<svg viewBox="0 0 320 230" role="img" aria-label="${n}" style="background:${bg}"><defs><radialGradient id="skin" cx=".35" cy=".3" r=".8"><stop stop-color="#f0a085"/><stop offset="1" stop-color="#8e2f1f"/></radialGradient></defs>${C(35,190,5,"#fff3")}${C(285,40,8,"#fff3")}${C(60,35,4,"#fff3")}${g}</svg>`).join("");
+if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)$("moods").querySelectorAll("svg").forEach(v=>v.pauseAnimations());
+const box=(x,y,w,h,f,r=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const taper=(p,w,fill,dot)=>{const at=t=>[0,1].map(k=>{const u=1-t;return u*u*u*p[0][k]+3*u*u*t*p[1][k]+3*u*t*t*p[2][k]+t*t*t*p[3][k]});let o="",s="";for(let i=0;i<=30;i++){const t=i/30,[x,y]=at(t),r=w*(1-t)+1.2;o+=C(x.toFixed(1),y.toFixed(1),r.toFixed(1),fill);if(i%3==1&&i<28)s+=C(x.toFixed(1),(y+r*.45).toFixed(1),(r*.3).toFixed(1),dot)}return o+s};
+const limbs=(len,w,curl,c,d)=>[-1,-.7,-.42,-.15,.15,.42,.7,1].map((v,i)=>{const x=160+v*30,k=i%2?curl:-curl;return `<g class="sway" style="animation-delay:-${i*.3}s">${taper([[x,115],[x+v*len*.5,140+k],[x+v*len,190-k],[x+v*len*1.1+k,175+k*.6]],w,c,d)}</g>`}).join("");
+const peek=y=>[136,184].map(x=>C(x,y,13,"var(--o)")+C(x,y,9,"#e8c24a")+box(x-7,y-2,14,5,"#111",2)).join("");
+const spots=(c,r,f="none")=>[[145,40],[175,52],[160,72],[138,68],[185,82],[168,30]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${c}" stroke-width="3"/>`).join("");
+const head=(rx,ry,cy,c)=>`<ellipse cx="160" cy="${cy}" rx="${rx}" ry="${ry}" fill="${c}"/>`;
+[["#a8623f","#f0c9a8",limbs(95,13,22,"#a8623f","#f0c9a8")+head(40,56,70,"#a8623f")+spots("#7d432a",4,"#7d432a")+peek(108)],
+["#c0392b","#f6b7a4",limbs(115,17,34,"#c0392b","#f6b7a4")+head(52,66,66,"#c0392b")+L("M140 30Q160 50 150 75M178 34Q170 55 184 72","#922b21",4)+peek(112)],
+["#d9a83a","#f7e3a8",limbs(75,10,18,"#d9a83a","#f7e3a8")+head(34,44,82,"#d9a83a")+spots("#1565d8",7)+peek(112)],
+["#5a3a2c","#efe4d4",limbs(120,8,28,"#5a3a2c","#efe4d4")+head(28,50,72,"#5a3a2c")+L("M136 56H184M134 72H186M140 40H180","#efe4d4",6)+peek(104)],
+["#e8836b","#ffd9cc",limbs(55,14,8,"#e8836b","#ffd9cc")+`<g fill="#e8836b"><ellipse cx="92" cy="68" rx="32" ry="17" transform="rotate(25 92 68)"/><ellipse cx="228" cy="68" rx="32" ry="17" transform="rotate(-25 228 68)"/></g>`+head(60,54,92,"#e8836b")+peek(108)],
+["#7b4a6b","#e6c3d6",limbs(100,11,44,"#7b4a6b","#e6c3d6")+head(46,48,80,"#7b4a6b")+spots("#e6c3d6",3,"#e6c3d6")+peek(108)]
+].forEach(([c,d,f],i)=>$("cast").insertAdjacentHTML("beforeend",`<svg viewBox="10 0 300 220" role="img" aria-label="Octopus species ${i+1}" style="--o:${c}">${C(40,30,4,"#fff3")}${C(280,50,6,"#fff3")}${f}</svg>`));
+const body6=(c)=>limbs(80,12,20,c,"#f6c7b4")+head(44,54,76,c)+peek(108);
+const grow=(k,inner)=>`<g transform="translate(160 190) scale(${k}) translate(-160 -190)">${inner}</g>`;
+const egg=[[130,90],[165,75],[195,100],[145,125],[180,135],[160,165]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="15" ry="21" fill="#f4e6d8"/>`+C(x-4,y+3,3,"#222")+C(x+4,y+3,3,"#222")).join("");
+const tag=(t,x,y,c="#39ff6a")=>`<text x="${x}" y="${y}" font-size="30" fill="${c}">${t}</text>`;
+const net=pts=>pts.map(([x,y],i)=>pts.slice(i+1).filter(([a,b])=>Math.hypot(a-x,b-y)<75).map(([a,b])=>flow(`M${x} ${y}L${a} ${b}`)).join("")+C(x,y,5,G)).join("");
+[net([[55,60],[60,120],[90,175],[265,60],[260,120],[230,175]])+flow("M60 120L130 100M260 120L190 130")+`<g style="filter:drop-shadow(0 0 6px #39ff6a)">${egg}</g>`+txt("hatch now?",22,35,15)+txt("or later?",225,35,15)+txt("0101",18,155,15)+txt("1100",255,155,15)+txt("overthinking: 8 arms loading…",62,215,14),
+grow(.45,body6("#e8a08a"))+flow("M55 90L125 160")+C(55,90,7,G)+txt("first data",20,70,15),
+grow(.7,body6("#d9735a"))+net([[35,80],[60,135],[40,190],[260,75],[285,135],[255,190]])+txt("learning patterns",95,45,15),
+grow(.9,body6("#c0503a"))+pane(12,60,70,30)+txt("left?",28,80,15)+pane(228,60,70,30)+txt("right?",242,80,15)+flow("M47 90Q50 140 100 150M263 90Q260 140 220 150")+txt("decision loop ∞",100,45,15),
+grow(.85,body6("#a8432f"))+box(105,150,110,56,"#cfd6ea",6)+C(160,178,8,"#8e2f1f")+box(92,206,136,9,"#9aa3bd")+pane(12,45,80,60)+L("M20 55L38 80L55 85L82 95",G,3)+txt("loss ↓",28,122)+pane(225,45,85,60)+txt("training",238,70)+txt("▮▮▮▯ 75%",232,90),
+net([[70,45],[115,28],[160,20],[205,28],[250,45],[45,100],[275,100]])+`<g style="filter:drop-shadow(0 0 8px #39ff6a)">${body6("#c0392b")}</g>`+visor.replace(smile,"").replaceAll("78","96").replaceAll('cy="90"','cy="108"')+L("M149 124Q160 132 171 124","#2b1166",3)+pane(12,145,75,50)+txt("think ✓",24,175)+pane(233,145,75,50)+txt("answer ✓",242,175)
+].forEach((g,i)=>$("evo").insertAdjacentHTML("beforeend",`<svg viewBox="10 0 300 225" role="img" aria-label="Evolution stage ${i+1}" style="--o:#c0503a;display:block;width:100%;background:#04202b;border:1px solid #39ff6a;border-radius:4px">${g}${tag(i+1,24,34,"#fff")}</svg>`+(i<5?'<div style="font-size:1.6rem">↓</div>':"")));
+let seq=0;
+$("feed").addEventListener("click",async()=>{const w=$("worry").value.trim(),id=++seq;
+if(window.claude||!window.fetch||!w||/suicid|kill myself|end my life|self.?harm|hurt myself|want to die/i.test(w))return;
+try{const res=await fetch("https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrlimit=3&prop=extracts%7Cinfo&exintro=1&explaintext=1&exsentences=3&exlimit=3&inprop=url&format=json&origin=*&gsrsearch="+encodeURIComponent(w));
+const pages=Object.values((await res.json()).query?.pages||{}).sort((a,b)=>a.index-b.index),box=$("refs");
+if(id!==seq||!pages.length)return;
+box.textContent="📚 Related facts from Wikipedia";
+const sum=document.createElement("span");sum.style.cssText="display:block;text-align:left;margin:8px 0";sum.textContent=pages[0].extract||"";box.append(sum);
+pages.forEach(x=>{const l=document.createElement("a");l.href=x.fullurl;l.target="_blank";l.rel="noopener";l.textContent=x.title;l.style.cssText="display:block;margin:6px 0;color:#39ff6a";box.append(l)})}catch(e){}});
+$("hype").onclick=()=>{n=Math.min(n+1,20);$("m").value=n;$("level").textContent="Your hype: "+(n<5?"mild wiggle 🐙":n<12?"eight-arm dance 💃":n<20?"ink everywhere 🎉":"maximum octopus 👑")};
+</script>
+<script>
+(()=>{const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,b=document.getElementById("boot"),t="> booting overthink_ai ... thoughts loaded: too many";
+if(calm){b.textContent=t;return}
+let i=0;const k=setInterval(()=>{b.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(k)},45);
+const c=document.getElementById("rain"),x=c.getContext&&c.getContext("2d");if(!x)return;
+let y=[];const size=()=>{c.width=innerWidth;c.height=innerHeight;y=Array(Math.ceil(c.width/16)).fill(0)};size();addEventListener("resize",size);
+setInterval(()=>{x.fillStyle="#0002";x.fillRect(0,0,c.width,c.height);x.fillStyle="#39ff6a";x.font="14px monospace";
+y.forEach((v,j)=>{x.fillText("01?{}<>"[Math.random()*7|0],j*16,v);y[j]=v>c.height&&Math.random()>.96?0:v+16})},70)})();
+</script>
+</body>
+</html>
