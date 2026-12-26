@@ -80,7 +80,11 @@ button:not(#octo){background:#000;color:#39ff6a;border:1px solid #39ff6a;border-
 <p id="boot"></p>
 
 <h1>Overthink AI</h1>
-<p>The meme octopus character that thought so hard it became an AI.<br><b>$OVERTHINK is launching on Liberty Launch 🚀</b></p>
+<p>The meme octopus character that thought so hard it became an AI.<br><b>$OVERTHINK is now launched on Liberty Launch (PulseChain) 🚀</b></p>
+<section><h2>Contract address</h2>
+<p id="ca" style="overflow-wrap:anywhere;user-select:all">0xceed5373d18917d24caf55c1c1bd36d52b730577</p>
+<button id="copyca">Copy address</button>
+<p id="copied" aria-live="polite"><small>Always check the full address before buying.</small></p></section>
 <p>🐙 Just a funny meme octopus, not an AI technology. He overthought so much that, in his own head, he became “Overthink AI”.</p>
 <button id="octo" aria-label="Tap the octopus for a thought">
 <svg viewBox="40 60 300 250" aria-hidden="true">
@@ -113,7 +117,7 @@ button:not(#octo){background:#000;color:#39ff6a;border:1px solid #39ff6a;border-
 
 <section><h2>For early supporters 💎</h2>
 <div class="grid">
-<div><i>🗽</i>Planned on Liberty Launch (PulseChain), which handles creation and pricing</div>
+<div><i>🗽</i>Launched on Liberty Launch (PulseChain), which handles creation and pricing</div>
 <div><i>🔢</i>1 billion supply, set by the protocol</div>
 <div><i>🤝</i>No presale. Any founder buys will be shown publicly</div>
 <div><i>🔥</i>1% of each curve trade buys back and burns</div>
@@ -134,7 +138,7 @@ button:not(#octo){background:#000;color:#39ff6a;border:1px solid #39ff6a;border-
 <p><small>The creator earns 0.05% of trading volume, paid in PCOCK and $OVERTHINK.</small></p></section>
 
 <section><h2>The journey 🗺️</h2>
-<p>🧠 Memes and stickers<br>⬇️<br>🎨 Contests and fan art<br>⬇️<br>🐙 Launch, if people love the octopus</p></section>
+<p>🧠 Memes and stickers<br>⬇️<br>🎨 Contests and fan art<br>⬇️<br>🐙 Launched ✅</p></section>
 
 <section><h2>Life of Overthink</h2>
 <div id="moods"></div>
@@ -162,11 +166,11 @@ button:not(#octo){background:#000;color:#39ff6a;border:1px solid #39ff6a;border-
 <p>📩 “I wrote ‘Regards’. Too cold?”</p>
 <p>🍜 “Noodles or rice? See you next week.”</p></section>
 
-<section><h2>How to join after launch 🧭</h2>
+<section><h2>How to join 🧭</h2>
 <p>1. Get a PulseChain wallet and keep your seed phrase secret 🔐<br>2. Keep a little PLS for gas and check the coin page for what you buy with ⛽<br>3. Open only the official coin link shown here ✅<br>4. Spend only what you can afford to lose 🙏</p></section>
 
 <section><h2>Questions you’re overthinking ❓</h2>
-<details><summary>Is it launched?</summary><p>Not yet. It is planned for Liberty Launch.</p></details>
+<details><summary>Is it launched?</summary><p>Yes, on Liberty Launch (PulseChain). Use the contract address shown above.</p></details>
 <details><summary>Will the price go up?</summary><p>Nobody knows. It can fall to zero.</p></details>
 <details><summary>Does it have a use?</summary><p>It’s a meme coin, made for fun and community.</p></details>
 <details><summary>Can I join without buying?</summary><p>Yes! Share memes and draw the octopus 🎨</p></details></section>
@@ -270,6 +274,11 @@ const c=document.getElementById("rain"),x=c.getContext&&c.getContext("2d");if(!x
 let y=[];const size=()=>{c.width=innerWidth;c.height=innerHeight;y=Array(Math.ceil(c.width/16)).fill(0)};size();addEventListener("resize",size);
 setInterval(()=>{x.fillStyle="#0002";x.fillRect(0,0,c.width,c.height);x.fillStyle="#39ff6a";x.font="14px monospace";
 y.forEach((v,j)=>{x.fillText("01?{}<>"[Math.random()*7|0],j*16,v);y[j]=v>c.height&&Math.random()>.96?0:v+16})},70)})();
+</script>
+<script>
+document.getElementById("copyca").onclick=()=>{const a=document.getElementById("ca"),m=document.getElementById("copied");
+const hold=()=>{getSelection().selectAllChildren(a);m.textContent="Press and hold the address to copy it."};
+navigator.clipboard?navigator.clipboard.writeText(a.textContent).then(()=>m.textContent="Copied ✅",hold):hold()};
 </script>
 </body>
 </html>
